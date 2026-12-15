@@ -1,0 +1,285 @@
+{
+  "users": [
+    {
+      "id": "usr_9d0b443d8304",
+      "email": "ashii7778900@gmail.com",
+      "name": "Admin",
+      "role": "admin",
+      "passwordHash": "738cd8350d2bae273fd093f69cc278574754ca8fd6b8ba3c01dab309619ae59b9847db8c1f72b4234e699c8b1ffa818d61cda4c528401c09a51e196d0b6b6aa4",
+      "salt": "8d3bbfb9a5ee0097afce02739a56f22f",
+      "status": "active",
+      "createdAt": "2026-12-10T15:58:16.803Z",
+      "username": "admin",
+      "analytics": {
+        "loginCount": 1,
+        "activeMinutes": 3,
+        "messagesSent": 0,
+        "statusesPosted": 0,
+        "aiQuestionsAsked": 0,
+        "lastActiveAt": "2026-12-15T13:43:17.197Z",
+        "lastHeartbeatMs": 1797340333514
+      },
+      "lastSeen": "2026-12-15T13:43:21.491Z"
+    },
+    {
+      "id": "usr_verify_member",
+      "email": "verify_member@example.com",
+      "name": "Verify Member",
+      "username": "verify_member",
+      "role": "member",
+      "passwordHash": "5ead0b980f98885c86b20f50565cefacc9440e2a544a970e921acae5df112a14c9a9b5a5f50fc5b3c808d44b417b32b483a9cc16ad049781892adc52feadf2ca",
+      "salt": "9d6c4064987dea0855414b7e3e2f7e6c",
+      "status": "active",
+      "about": "Verification Member",
+      "avatarColor": "#0369A1",
+      "analytics": {
+        "loginCount": 1,
+        "activeMinutes": 0,
+        "messagesSent": 0,
+        "statusesPosted": 0,
+        "aiQuestionsAsked": 0,
+        "lastActiveAt": "2026-12-15T13:43:42.969Z"
+      },
+      "createdAt": "2026-12-15T13:43:12.737Z",
+      "personalInviteCode": "SM-431772-84C650",
+      "lastSeen": "2026-12-15T13:43:48.987Z"
+    }
+  ],
+  "invites": [
+    {
+      "code": "SM-431772-84C650",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:43:12.737Z",
+      "usedByEmails": [
+        "verify_member@example.com"
+      ],
+      "active": true,
+      "recipientName": "Verify Member",
+      "targetEmail": "verify_member@example.com"
+    },
+    {
+      "code": "SM-1BC690-96384B",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-13T09:51:48.303Z",
+      "usedByEmails": [],
+      "active": true,
+      "isMaster": true
+    },
+    {
+      "code": "CLIP-EABDA6",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-10T15:53:53.498Z",
+      "usedByEmails": [],
+      "active": true,
+      "isMaster": false
+    },
+    {
+      "code": "SM-CE2361-D9C1AC",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-14T10:05:36.579Z",
+      "usedByEmails": [
+        "__smoke_test_999@gmail.com"
+      ],
+      "active": true,
+      "recipientName": "Smoke Test Member",
+      "targetEmail": "__smoke_test_999@gmail.com"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_team_community",
+      "type": "group",
+      "name": "General Community",
+      "description": "Main public chat room for all members & announcements",
+      "isPublic": true,
+      "avatarColor": "#008069",
+      "participantEmails": [
+        "ashii7778900@gmail.com",
+        "verify_member@example.com"
+      ],
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-14T10:05:36.779Z",
+      "updatedAt": "2026-12-14T10:05:36.779Z",
+      "lastMessagePreview": "Welcome to the chat room — say hello!",
+      "lastMessageAt": "2026-12-14T10:05:36.779Z"
+    }
+  ],
+  "messages": [],
+  "statuses": [],
+  "media": [],
+  "appUpdates": [
+    {
+      "id": "upd_1797342201097_11430c",
+      "version": "9.9.9",
+      "title": "Mandatory Studio Update Test",
+      "body": "App Name -> SM AUTOMATIONS • App Tagline updated • Welcome greeting updated • Announcement banner updated • Theme -> ocean-cobalt • Font -> plus-jakarta • Animation -> silk-fade • Wallpaper -> none • Custom feature card cleared",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:43:21.097Z"
+    },
+    {
+      "id": "upd_build_sm_b_d0f8652b1a67",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:31:42.122Z"
+    },
+    {
+      "id": "upd_build_sm_b_82ee61f977f5",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:30:39.667Z"
+    },
+    {
+      "id": "upd_build_sm_b_e7dfa4cad600",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:22:05.234Z"
+    },
+    {
+      "id": "upd_build_sm_b_fed5e146ac65",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:04:48.377Z"
+    },
+    {
+      "id": "upd_build_sm_b_e1e90f306b0e",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T12:53:17.524Z"
+    },
+    {
+      "id": "upd_build_sm_b_b1619bb66da2",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T12:46:57.317Z"
+    },
+    {
+      "id": "upd_build_sm_b_63b30ec7dcbb",
+      "version": "0.1",
+      "title": "AI Reliability, Joined Users Archive & Safe Rejoin Update",
+      "body": "• Fixed Admin & Member AI Chatbots against 503 high-demand errors with automatic multi-model retries & 1-tap Retry.\n• Added Joined Users & Saved Profile Archive in Share Links so every member's name, Gmail, phone, status & personal invite link stay preserved.\n• Leaving the app now keeps your profile, invite code & all chats safe forever — rejoin anytime with just your Gmail/Phone & Invite Code.\n• Previous users, chats & data remain 100% safe across every app update.",
+      "category": "release",
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-14T10:05:18.295Z"
+    }
+  ],
+  "niches": [
+    {
+      "id": "niche_tiktok_starter",
+      "platform": "tiktok",
+      "title": "High-Retention Faceless Storytelling & Facts",
+      "nicheCategory": "TikTok Automation · Creativity Program",
+      "summary": "1-minute+ vertical visual stories (psychology, mystery facts, luxury tech) formatted for Tier-1 audiences (US, UK, CA) with strong 3-second hooks.",
+      "tips": "1. First 3 seconds mein curiosity hook lagayein.\n2. Captions bold aur readable rakhein.\n3. Video duration 62–75 seconds rakhein for RPM eligibility.",
+      "targetAudience": "USA / UK / Tier-1",
+      "cpmOrRpmNote": "$0.60 – $1.40 RPM",
+      "pinned": true,
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-12T11:33:22.003Z",
+      "updatedAt": "2026-12-12T11:33:22.003Z"
+    },
+    {
+      "id": "niche_youtube_starter",
+      "platform": "youtube",
+      "title": "Documentary & AI Business Case Studies",
+      "nicheCategory": "YouTube Automation · Long-Form",
+      "summary": "8–14 minute deep-dive faceless documentaries explaining brand turnarounds, tech breakthroughs, and digital income systems.",
+      "tips": "1. High-CTR thumbnail mein 2-3 words max rakhein.\n2. First 30 seconds mein clear payoff promise dein.\n3. Clean chapters + voice pacing maintain karein.",
+      "targetAudience": "Global English / Tech & Finance",
+      "cpmOrRpmNote": "$6 – $15 CPM",
+      "pinned": true,
+      "createdBy": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-12T11:33:22.003Z",
+      "updatedAt": "2026-12-12T11:33:22.003Z"
+    }
+  ],
+  "lockResetRequests": [],
+  "persistentSessions": [
+    {
+      "id": "ps_verify_admin",
+      "cookieHash": "1a0a5fb2c94e3e718a30ff35c61f8e6902535ccd73ca25ed829b6ecc2fa1e1af",
+      "bearerHash": "1df89f9a468b74b7131b6b07dc16e4f8cfbfe5e5d3f5fbbf1625e731eae976f6",
+      "userId": "usr_9d0b443d8304",
+      "email": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:43:12.737Z",
+      "lastUsedAt": "2026-12-15T13:43:17.088Z",
+      "expiresAt": "2027-12-15T13:43:17.088Z",
+      "recentBearerHashes": [
+        "e4aa38d8aa78d6f1d7303a0e6e54cd4d8e2518181516645bef6b4b8314b15cbc"
+      ]
+    },
+    {
+      "id": "ps_verify_member",
+      "cookieHash": "2b6aea0bed0b40a778e2bf4572ef9cb457437512e27df03d102c3906ae6a0cad",
+      "bearerHash": "ea4a93addbb002e422b1a4d56e45b36e92cf8656cbcddad479f47f5f3301542c",
+      "userId": "usr_verify_member",
+      "email": "verify_member@example.com",
+      "createdAt": "2026-12-15T13:43:12.737Z",
+      "lastUsedAt": "2026-12-15T13:43:42.866Z",
+      "expiresAt": "2027-12-15T13:43:42.866Z",
+      "recentBearerHashes": [
+        "17815599059cef4ae25dae4340352acbc8d8e20976f40128fad02d00fb1e190f",
+        "f91fd941a32ed10ff545b846c56600689b1a116cbb8bd5fb5f4af87282126015"
+      ]
+    },
+    {
+      "id": "ps_7e71c06ae5e5cb49",
+      "cookieHash": "3bd45000f8a2bc77d0c969c2918d938e7c34bb7016b5007cc127e4eccd52423a",
+      "bearerHash": "8a279a80208bde66872816b3829ddf690dfc7ae87f6c3a1a25d5eeae420ac8f6",
+      "deviceRememberHash": "286f0c04035c6b951e2f16f5853829265c60bd4c1260b0a0e5a2d0af2b798c77",
+      "userId": "usr_9d0b443d8304",
+      "email": "ashii7778900@gmail.com",
+      "createdAt": "2026-12-15T13:04:58.153Z",
+      "lastUsedAt": "2026-12-15T13:23:17.114Z",
+      "expiresAt": "2027-12-15T13:23:17.114Z",
+      "recentBearerHashes": [
+        "b29dceb0e7b2f08a9de5cf823f57bf2af142e322c4f57a1c81e360e4cba8d5fc",
+        "54346437e89327ae2a69656474032efe788ce5c0ea28d91450f2f084d5234963",
+        "e4e9f77816bc6b8c868722d34e328c61ba8c5affcf414babf3043bfe9fafe0d4"
+      ]
+    }
+  ],
+  "pendingUserAiInquiries": [],
+  "aiChats": {},
+  "creatorAccounts": [],
+  "mediaProjects": [],
+  "settings": {
+    "publicSignupEnabled": true,
+    "requireAdminApproval": true,
+    "allowMemberToMemberChat": false,
+    "aiAutoReplyWhenOffline": true,
+    "appName": "SM AUTOMATIONS",
+    "appTagline": "Private Messaging, Creator Niches & Urdu AI Hub",
+    "appVersion": "9.9.9",
+    "themeId": "ocean-cobalt",
+    "fontId": "plus-jakarta",
+    "animationThemeId": "silk-fade",
+    "wallpaperId": "none",
+    "accentColor": "#0369A1",
+    "welcomeMessage": "Welcome to the app made by Asad Kharal",
+    "bannerMessage": "",
+    "masterRecoveryCode": "Asad2599",
+    "masterInviteCode": "SM-1BC690-96384B",
+    "forceUpdateRequired": true,
+    "updateReleaseId": "rel_1797342201097_0f83c9",
+    "customFeatureBanner": null
+  }
+}

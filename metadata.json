@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Remix ClipPulse Studio",
+  "description": "SM Automations is an all-in-one AI-powered platform featuring an intelligent AI chatbot, admin management system, smart automation tools, AI content generation, and creative video and GIF production studio. Manage users, automate tasks, generate ideas, and access powerful AI tools in one place.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

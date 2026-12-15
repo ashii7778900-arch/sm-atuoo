@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --app-font-sans: "DM Sans", system-ui, sans-serif;
+    --app-font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+    --brand-primary: #0369a1;
+    --brand-deep: #0c4a6e;
+    --brand-soft: #e0f2fe;
+    --brand-soft-text: #075985;
+    --brand-bubble-out: #dbeafe;
+    --brand-bubble-out-text: #0f172a;
+    --brand-canvas: #f0f6fa;
+    --brand-chat-wall: #e6eff6;
+    --brand-surface: #ffffff;
+    --brand-border: #dce7f0;
+    --brand-text: #0f172a;
+    --brand-muted: #475569;
+    --brand-gradient: linear-gradient(135deg, #0284c7 0%, #0369a1 50%, #1e3a8a 100%);
+    --brand-header-gradient: linear-gradient(120deg, #075985 0%, #0369a1 55%, #0284c7 100%);
+    --brand-bubble-out-gradient: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 100%);
+    --brand-wall-gradient: linear-gradient(160deg, #eaf3fa 0%, #dfecf7 52%, #e8f4f8 100%);
+  }
+
+  html,
+  body {
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: var(--app-font-sans, var(--font-sans));
+    scroll-behavior: smooth;
+    background-color: var(--brand-canvas);
+    color: var(--brand-text);
+  }
+
+  #root {
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--app-font-display, var(--font-display));
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes smSilkFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes smSpringPopIn {
+  0% { opacity: 0; transform: scale(0.96) translateY(6px); }
+  70% { opacity: 1; transform: scale(1.01) translateY(0); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes smStudioSlideIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes smAuroraBreathe {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.96; transform: scale(1.006); }
+}
+
+@keyframes smGlassShimmer {
+  0%, 100% { opacity: 1; transform: translateY(0); }
+  50% { opacity: 0.95; transform: translateY(-1px); }
+}
+
+@keyframes smCardGlideIn {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes smCinemaZoomIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes smGentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-3px); }
+}
+
+[data-anim-theme="silk-fade"] main > *,
+[data-anim-theme="silk-fade"] [role="dialog"] > * {
+  animation: smSilkFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+[data-anim-theme="spring-pop"] main > *,
+[data-anim-theme="spring-pop"] [role="dialog"] > *,
+[data-anim-theme="spring-pop"] article {
+  animation: smSpringPopIn 300ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+[data-anim-theme="studio-slide"] main > *,
+[data-anim-theme="studio-slide"] [role="dialog"] > * {
+  animation: smStudioSlideIn 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+[data-anim-theme="aurora-breathe"] header,
+[data-anim-theme="aurora-breathe"] [role="dialog"] > * {
+  animation: smAuroraBreathe 4.2s ease-in-out infinite;
+}
+
+[data-anim-theme="glass-shimmer"] article,
+[data-anim-theme="glass-shimmer"] [role="dialog"] > * {
+  animation: smGlassShimmer 3.2s ease-in-out infinite;
+}
+
+[data-anim-theme="magnetic-lift"] button,
+[data-anim-theme="magnetic-lift"] article {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease;
+}
+
+[data-anim-theme="magnetic-lift"] button:hover:not(:disabled),
+[data-anim-theme="magnetic-lift"] article:hover {
+  transform: translateY(-2px);
+}
+
+[data-anim-theme="card-glide"] main > *,
+[data-anim-theme="card-glide"] article {
+  animation: smCardGlideIn 250ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+[data-anim-theme="cinema-zoom"] main > *,
+[data-anim-theme="cinema-zoom"] [role="dialog"] > * {
+  animation: smCinemaZoomIn 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+[data-anim-theme="gentle-float"] article,
+[data-anim-theme="gentle-float"] [role="dialog"] > * {
+  animation: smGentleFloat 4.5s ease-in-out infinite;
+}
+
+[data-anim-theme="crisp-instant"] * {
+  transition-duration: 75ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

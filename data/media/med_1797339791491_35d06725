@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1a1a3a"/>
+      <stop offset="100%" stop-color="#0a0a1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00f3ff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#00f3ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f3ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#bg)"/>
+  <circle cx="93" cy="61" r="1.2" fill="#FFFFFF" opacity="0.25"/><circle cx="290" cy="192" r="2.1" fill="#FFFFFF" opacity="0.41"/><circle cx="487" cy="323" r="3" fill="#FFFFFF" opacity="0.57"/><circle cx="684" cy="454" r="1.2" fill="#FFFFFF" opacity="0.73"/><circle cx="201" cy="585" r="2.1" fill="#FFFFFF" opacity="0.25"/><circle cx="398" cy="716" r="3" fill="#FFFFFF" opacity="0.41"/><circle cx="595" cy="143" r="1.2" fill="#FFFFFF" opacity="0.57"/><circle cx="112" cy="274" r="2.1" fill="#FFFFFF" opacity="0.73"/><circle cx="309" cy="405" r="3" fill="#FFFFFF" opacity="0.25"/><circle cx="506" cy="536" r="1.2" fill="#FFFFFF" opacity="0.41"/><circle cx="23" cy="667" r="2.1" fill="#FFFFFF" opacity="0.57"/><circle cx="220" cy="94" r="3" fill="#FFFFFF" opacity="0.73"/><circle cx="417" cy="225" r="1.2" fill="#FFFFFF" opacity="0.25"/><circle cx="614" cy="356" r="2.1" fill="#FFFFFF" opacity="0.41"/><circle cx="131" cy="487" r="3" fill="#FFFFFF" opacity="0.57"/><circle cx="328" cy="618" r="1.2" fill="#FFFFFF" opacity="0.73"/><circle cx="525" cy="45" r="2.1" fill="#FFFFFF" opacity="0.25"/><circle cx="42" cy="176" r="3" fill="#FFFFFF" opacity="0.41"/><circle cx="239" cy="307" r="1.2" fill="#FFFFFF" opacity="0.57"/><circle cx="436" cy="438" r="2.1" fill="#FFFFFF" opacity="0.73"/><circle cx="633" cy="569" r="3" fill="#FFFFFF" opacity="0.25"/><circle cx="150" cy="700" r="1.2" fill="#FFFFFF" opacity="0.41"/><circle cx="347" cy="127" r="2.1" fill="#FFFFFF" opacity="0.57"/><circle cx="544" cy="258" r="3" fill="#FFFFFF" opacity="0.73"/>
+  <circle cx="360" cy="589" r="302" fill="url(#glow)"/>
+  <rect x="-10" y="833" width="70" height="447" rx="4" fill="#020617" opacity="0.58"/><rect x="56" y="780" width="70" height="500" rx="4" fill="#020617" opacity="0.58"/><rect x="122" y="727" width="70" height="553" rx="4" fill="#020617" opacity="0.58"/><rect x="188" y="824" width="70" height="456" rx="4" fill="#020617" opacity="0.58"/><rect x="254" y="771" width="70" height="509" rx="4" fill="#020617" opacity="0.58"/><rect x="320" y="718" width="70" height="562" rx="4" fill="#020617" opacity="0.58"/><rect x="386" y="815" width="70" height="465" rx="4" fill="#020617" opacity="0.58"/><rect x="452" y="762" width="70" height="518" rx="4" fill="#020617" opacity="0.58"/><rect x="518" y="859" width="70" height="421" rx="4" fill="#020617" opacity="0.58"/><rect x="584" y="806" width="70" height="474" rx="4" fill="#020617" opacity="0.58"/><rect x="650" y="753" width="70" height="527" rx="4" fill="#020617" opacity="0.58"/><rect x="716" y="850" width="70" height="430" rx="4" fill="#020617" opacity="0.58"/>
+  <rect x="0" y="922" width="720" height="358" fill="url(#floor)"/>
+  <line x1="0" y1="922" x2="720" y2="922" stroke="#00f3ff" stroke-width="2.5" opacity="0.55"/>
+  
+      <ellipse cx="360" cy="734" rx="135" ry="26" fill="none" stroke="#00f3ff" stroke-width="4" opacity="0.75"/>
+      <rect x="288" y="579" width="144" height="125" rx="28" fill="#0F172A" stroke="#00f3ff" stroke-width="4"/>
+      <circle cx="360" cy="637" r="24" fill="#00f3ff" opacity="0.9"/>
+      <circle cx="360" cy="637" r="11" fill="#FDE047"/>
+      <rect x="304" y="474" width="112" height="90" rx="24" fill="#1E293B" stroke="#00f3ff" stroke-width="4"/>
+      <rect x="324" y="507" width="72" height="22" rx="11" fill="#38BDF8"/>
+      <line x1="360" y1="474" x2="360" y2="441" stroke="#00f3ff" stroke-width="4"/>
+      <circle cx="360" cy="435" r="8" fill="#FDE047"/>
+    
+  <rect x="190" y="950" width="340" height="38" rx="19" fill="#020617" fill-opacity="0.65" stroke="#00f3ff" stroke-opacity="0.45"/>
+  <text x="360" y="974" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#E2E8F0">activating systems</text>
+</svg>

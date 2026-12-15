@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="smGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="60%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#smGrad)" />
+  <circle cx="256" cy="244" r="146" stroke="#FFFFFF" stroke-width="22" stroke-opacity="0.92" />
+  <path d="M352 350L386 384L332 374" fill="#FFFFFF" fill-opacity="0.92" />
+  <text
+    x="256"
+    y="272"
+    text-anchor="middle"
+    fill="#FBBF24"
+    font-family="Plus Jakarta Sans, sans-serif"
+    font-size="112"
+    font-weight="800"
+    letter-spacing="-4"
+  >
+    SM
+  </text>
+</svg>
